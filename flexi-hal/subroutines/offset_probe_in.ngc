@@ -1,0 +1,8 @@
+o<offset_probe_in> sub
+;Subprogram to start the "offset_probe_in" subroutine.
+
+  M65 P1
+
+o<offset_probe_in> endsub
+
+M2 (end program)

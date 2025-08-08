@@ -1,0 +1,26 @@
+T1   P1   D+0.118100 Z+31.636004 ; 3MM ball end  mill
+T2   P2   D+0.062500 Z+0.100000 ; 1/16 end mill
+T3   P3   D+0.201000 Z+20.719007 ; #7 tap drill
+T4   P4   D+9.525000 Z+23.963993 ; 3/8 end mill
+T5   P5   D+6.000000 Z+17.056000 ; 6MM end mill
+T6   P6   D+6.000000 Z+10.904000 ; 6mm chamfer end mill
+T7   P7   D+6.350000 Z+31.164003 ; 1/4" end mill
+T8   P8   D+3.000000 Z+14.520000 ; 3MM flat end mill
+T9   P9   D+6.350000 Z+13.916000 ; 1/4" flat end mill 2 flute
+T10  P10  D+6.350000 Z+37.428000 ; 1/4" flat end mill 3 flute
+T11  P11  D+6.350000 Z+10.844000 ; 1/4" 90 deg chamfer carbide
+T12  P12  D+4.762500 Z+36.556007 ; 3/16" single flute flat end mill
+T13  P13  D+3.175000 Z+10.224010 ; 1/8" single flute flat endmill
+T14  P14  D+3.175000 Z+43.204009 ; 1/8" 2 flute carbide flat endmill
+T15  P15  D+7.937500 Z+7.219997 ; 5/16" 3 flute flat endmill
+T16  P16  D+7.937500 Z+63.096003 ; 5/16" helical 2 flute
+T17  P17  D+6.350000 Z+28.627996 ; 1/4" helical 3 flute
+T18  P18  D+12.700000 Z+54.396000 ; 1/2" 3 flute flat endmill
+T19  P19  D+35.000000 Z+13.476000 ; 35MM facemill 3 flute frasier
+T50  P50  D+0.098000 Z+33.472001 ; #40 drill .098"
+T51  P51  D+6.350000 Z+21.188002 ; 1/4" drll
+T52  P52  D+3.175000 Z+51.016006 ; 1/8" twist drill
+T70  P70  D+3.632200 Z+32.996009 ; .143" threadmill #6-32 3 flute
+T73  P0   D+6.000000 Z+17.536000 ; 6MM thread mill 4 flute
+T99  P99  D+2.000000 X+78.020000 Y+9.298000 Z+45.564000 ; Probe Tool 0.125" ball Probe Tip
+T99999 P99999 Z+0.100000 ; big tool number

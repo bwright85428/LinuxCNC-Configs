@@ -1,0 +1,15 @@
+o<offset_probe_out> sub
+;Subprogram to start the "offset_probe_out" subroutine.
+
+#<z_machine_position> = #<_z> 
+#<tool_in_spindle> = #3991 ;Value from system variable
+#<probe_tool_number> = #3014
+
+  o<91> if [#<tool_in_spindle> EQ #<probe_tool_number>]
+    G53 Z0
+    M64 P1
+  o<91> endif
+
+o<offset_probe_out> endsub
+
+M2 (end program)

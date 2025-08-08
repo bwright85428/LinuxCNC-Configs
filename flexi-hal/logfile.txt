@@ -1,0 +1,50 @@
+ Log file for the subroutine "tool_touch_off.ngc" Version 5.0.0 from TooTall18T
+ Mode: 0.000000
+ Fast: 500.000000
+ Slow: 200.000000
+ Travel: 2000.000000
+ Zmax travel: 20.000000
+ XY max travel: 0.000000
+ Retract: 7.000000
+ spindle_zero_height: 60.000000
+ ===
+ tool touch x coodrs: 7.450000
+ tool touch y coodrs: 110.416800
+ tool touch z coodrs: -96.500000
+ Min XYZ: -0.010000 -0.100000 -120.000000
+ Max XYZ: 335.000000 208.000000 0.000000
+ Pos XYZ: -293.507503 6.118800 37.208000
+ === MAIN ===
+ No Probe Basic: ######
+ tool table: 1.000000
+ tool min dis: 20.000000
+ === OPTION Generally ===
+ Brake: 0.000000
+ Back: 0.000000
+ Spindel stop: 5.000000
+ disable g30 pos: 1.000000
+ Additional reps: 0.000000
+ Last try: 0.000000
+ === OPTION Tool diameter ===
+ offset_diameter: 25.000000
+ offset_direction: 0.000000
+ offset_value: 50.000000
+ === OPTION Tool edge-finder ===
+ Finder No: 99.000000
+ Finder X: 45.488000 
+ Finder Y: 139.778000 
+ Finder diff: -42.556000
+ === OPTION Pre change pos ===
+ ============================
+ Old tool: 99.000000 / New tool: 99.000000
+ ============================
+ Offset_Z: 82.748000
+ Old tool length: 45.540000
+ Old tool
+ Probe start pos: -73.516000
+ max travel: 20.000000
+ Fast probe: -10.740000
+ ============================
+ Slow probe: -10.732000
+ New tool length: 45.576000
+ END

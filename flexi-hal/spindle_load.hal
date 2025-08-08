@@ -1,0 +1,7 @@
+#probe_basic spindle load indicator
+
+	net spindle-load vfd.OutA => qtpyvcp.spindle-load-indicator.in-f
+	
+    
+    #set this to max current of spindle. Will be shown as reported current/max-val
+	setp qtpyvcp.spindle-load-indicator.max-val 10
